@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Thet Htoo Myat 👋
 
-<!--
-**thethtoomyat/thethtoomyat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Medical Doctor | MBBS | MMedSc (Forensic Medicine)
 
-Here are some ideas to get you started:
+I am transitioning into Healthcare Intelligence by combining medicine, clinical research, data analytics, and health informatics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+
+- SQL
+- Python
+- Statistics
+- Power BI
+- Health Informatics
+- Clinical Research
+
+## Career Goal
+
+To become an internationally employable Healthcare Intelligence Professional who transforms clinical data into trustworthy evidence for better healthcare decisions.
+
+## Current Project
+
+🚀 Project Phoenix
+
+Building skills in:
+
+- Clinical Data Analytics
+- Healthcare Analytics
+- Clinical Research
+- AI in Healthcare
+- Evidence-Based Medicine
+
+## Connect
+
+- LinkedIn (Coming Soon)
+- Portfolio Website (Coming Soon)
